@@ -1,0 +1,3 @@
+artifacts/tfidf_train.npz
+__pycache__/
+.DS_Store

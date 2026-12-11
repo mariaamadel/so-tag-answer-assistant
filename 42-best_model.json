@@ -1,0 +1,7 @@
+{
+ "best_representation": "TF-IDF",
+ "best_classifier": "LogisticRegression",
+ "best_micro_f1_at_5": 0.3787,
+ "best_macro_f1_at_5": 0.4025,
+ "full_system_micro_f1_at_5": 0.37003921568627457
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "title": "ASP.Net 2.0 Application without Business Logic Layer?",
+  "body": "Is it \"acceptable\" to have an ASP.Net 2.0 application without the BLL (Business Logic Layer) as the following? SQL Server Data Storage & Stored Procedures Data Link Layer (Strongly Typed Table Adapters) connecting to Stored Procs Presentation Layer ASPX Pages with Code behind and ObjectDataSource for connection straight to the DLL Is a BLL always preferable, even if business logic is entirely validatable in the presentation's code behind? What are the potential drawbacks for not using a BLL?"
+ },
+ {
+  "title": "Data Layer Best Practices",
+  "body": "I am in the middle of a \"discussion\" with a colleague about the best way to implement the data layer in a new application. One viewpoint is that the data layer should be aware of business objects (our own classes that represent an entity), and be able to work with that object natively. The opposing viewpoint is that the data layer should be object-agnostic, and purely handle simple data types (strings, bools, dates, etc.) I can see that both approaches may be valid, but my own viewpoint is that I prefer the former. That way, if the data storage medium changes, the business layer doesn't (neces"
+ },
+ {
+  "title": "Update Panel inside of a UserControl inside of a Repeater inside of another UpdatePanel",
+  "body": "Yes, it sounds crazy....It might be. The final updatepanel does not appear to trigger anything, it just refreshes the update panels and does not call back to the usercontrol hosting it. Any ideas? EDIT: I got it posting back, however the controls inside the final usercontrol have lost their data...I'm thinking its because the main repeater is rebinding on each postback...Not sure where to take this one now."
+ },
+ {
+  "title": "What is the best quick-read Python book out there?",
+  "body": "I am taking a class that requires Python. We will review the language in class next week, and I am a quick study on new languages, but I was wondering if there are any really great Python books I can grab while I am struggling through the basics of setting up my IDE, server environment and all those other \"gotchas\" that come with a new programming language. Suggestions?"
+ }
+]
