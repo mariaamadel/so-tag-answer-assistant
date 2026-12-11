@@ -228,14 +228,14 @@ def main():
     st.text_area("Question body", key="body_in", height=180,
                  placeholder="I have two dicts and want to combine them without a loop...")
 
-    run = st.button("Predict tags and find similar questions", type="primary")
-
     st.markdown("**Examples**")
-    cols = st.columns(len(res["examples"]))
-    for i, col in enumerate(cols):
-        with col:
-            st.button(res["examples"][i]["title"][:42], key=f"ex{i}",
+    ex_cols = st.columns(2)
+    for i, ex in enumerate(res["examples"]):
+        with ex_cols[i % 2]:
+            st.button(ex["title"], key=f"ex{i}",
                       on_click=_load_example, args=(i,), width='stretch')
+
+    run = st.button("Predict tags and find similar questions", type="primary")
 
     if run:
         st.session_state["result"] = predict(res, st.session_state["title_in"],
